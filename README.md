@@ -10,11 +10,25 @@ Abra o `index.html` no navegador — é 100% estático, sem build.
 Projeto estático, sem configuração. Basta importar o repositório na Vercel;
 ela serve o `index.html` da raiz automaticamente.
 
-## Pontos a conectar (placeholders)
-- **Formulários** (`Quero ser aluna / voluntário(a) / parceiro(a)`, `Doar`): troque os
-  links no objeto `FORMS` no `<script>` do `index.html` pelos formulários Google reais.
-- **Contato / redes sociais** (footer): e-mail, WhatsApp e Instagram estão como placeholder.
+## Teste vocacional e a plataforma Vozes Talent
+O teste ("Diagnóstico Vozes do Futuro") fica na própria página inicial, na seção `#teste`
+(`js/teste-vocacional.js`). No resultado, o botão "Criar minha conta" leva para a plataforma
+com as duas áreas no endereço:
+
+```
+https://vozestalent.visionnaire.io/resultado-do-teste?area=dados&area2=backend
+```
+
+A plataforma confere as áreas, guarda o resultado e grava na conta da aluna depois do cadastro
+ou do login. Os códigos das áreas (`frontend`, `backend`, `dados`, `ciberseguranca`, `produto`)
+são os mesmos da tabela de áreas da plataforma. O endereço da plataforma fica em `APP_URL`, no
+começo do script. O antigo `diagnostico.html` redireciona para `index.html#teste`.
+
+## Pontos a conectar
+- **Depoimentos:** a seção "Quem já está na Vozes" tem dois depoimentos de exemplo, entre
+  colchetes. Troque pelos textos reais, com autorização.
 
 ## Identidade
-Baseada na logo (coração em ondas sonoras) — gradiente `#2E6BFF → #8B2FE0 → #E8299B`
-sobre fundo claro. Marca recriada em SVG inline (sem dependência de imagem).
+Cores e fonte (Plus Jakarta Sans) do Figma da plataforma Vozes Talent, em `css/landing.css`,
+com a logo da Vozes (coração em ondas sonoras). As outras páginas (`login.html`,
+`dashboard.html`, `comunidade.html`, `encontro.html`) continuam com o `css/style.css`.
